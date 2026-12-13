@@ -46,6 +46,9 @@ The dashboard provides insights into laptop pricing, RAM, operating systems, sto
 ## 📂 Project Files
 - Excel Dashboard
 - Dashboard Screenshot
+  
+## Dashboard Preview
+![Amazon Sales Dashboard](Laptop_Dashboard.png)
 
 ## 📚 Learning Outcomes
 - Data Analysis using Excel
